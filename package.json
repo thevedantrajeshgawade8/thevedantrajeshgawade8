@@ -1,0 +1,15 @@
+{
+  "name": "thevedantrajeshgawade8",
+  "version": "1.0.0",
+  "description": "Animated contribution-square SVG GitHub Profile README generator for VEDANT",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/generate.mjs",
+    "generate": "node scripts/generate.mjs",
+    "preview": "node scripts/preview.mjs"
+  },
+  "dependencies": {
+    "sharp": "^0.34.5",
+    "simple-icons": "^14.0.0"
+  }
+}

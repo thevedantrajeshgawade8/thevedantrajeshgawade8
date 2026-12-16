@@ -1,0 +1,188 @@
+{
+  "profile": {
+    "username": "thevedantrajeshgawade8",
+    "displayName": "VEDANT",
+    "role": "AI Developer | GenAI & Agentic AI Explorer",
+    "location": "Pune, India",
+    "status": "Building AI-powered projects & exploring emerging tech",
+    "focus": "Building AI-powered projects and exploring emerging technologies.",
+    "avatarPath": "./avatar.jpg",
+    "learning": [
+      "Python",
+      "Machine Learning",
+      "Generative AI",
+      "Agentic AI",
+      "Prompt Engineering",
+      "Backend Development"
+    ]
+  },
+  "commits": [
+    {
+      "hash": "a9f4c21",
+      "tag": "HEAD -> main",
+      "message": "Building AI-powered projects and experimenting with emerging technologies."
+    },
+    {
+      "hash": "7e3b108",
+      "tag": "genai",
+      "message": "Exploring GenAI, Agentic AI and Python."
+    },
+    {
+      "hash": "4c8d92a",
+      "tag": "projects",
+      "message": "Built PRIVEX, a privacy intelligence and redaction engine, and worked on Fix Camp."
+    },
+    {
+      "hash": "1a0e5f3",
+      "tag": "init",
+      "message": "Started my engineering journey in Computer Science (AI)."
+    }
+  ],
+  "techStack": [
+    {
+      "name": "Python",
+      "icon": "siPython",
+      "color": "#3776AB"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "siJavascript",
+      "color": "#F7DF1E"
+    },
+    {
+      "name": "HTML5",
+      "icon": "siHtml5",
+      "color": "#E34F26"
+    },
+    {
+      "name": "CSS3",
+      "icon": "siCss3",
+      "color": "#1572B6"
+    },
+    {
+      "name": "React",
+      "icon": "siReact",
+      "color": "#61DAFB"
+    },
+    {
+      "name": "Node.js",
+      "icon": "siNodedotjs",
+      "color": "#5FA04E"
+    },
+    {
+      "name": "Git",
+      "icon": "siGit",
+      "color": "#F05032"
+    },
+    {
+      "name": "GitHub",
+      "icon": "siGithub",
+      "color": "#E6EDF3"
+    },
+    {
+      "name": "Supabase",
+      "icon": "siSupabase",
+      "color": "#3FCF8E"
+    },
+    {
+      "name": "Gemini",
+      "icon": "siGooglegemini",
+      "color": "#8E75B2"
+    },
+    {
+      "name": "Generative AI",
+      "icon": "custom:genai",
+      "color": "#39D353"
+    },
+    {
+      "name": "Machine Learning",
+      "icon": "custom:ml",
+      "color": "#58A6FF"
+    },
+    {
+      "name": "n8n",
+      "icon": "siN8n",
+      "color": "#EA4B71"
+    },
+    {
+      "name": "VS Code",
+      "icon": "custom:vscode",
+      "color": "#007ACC"
+    },
+    {
+      "name": "Antigravity",
+      "icon": "custom:antigravity",
+      "color": "#A371F7"
+    },
+    {
+      "name": "Tailwind CSS",
+      "icon": "siTailwindcss",
+      "color": "#06B6D4"
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "name": "PRIVEX",
+      "subtitle": "Privacy Intelligence & Redaction Engine",
+      "description": "Browser-based PII detection and sanitization tool.",
+      "technologies": [
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "url": "[INSERT REPOSITORY URL]"
+    },
+    {
+      "id": "project-2",
+      "name": "Fix Camp",
+      "subtitle": "Campus Issue Platform",
+      "description": "A campus issue reporting and management platform.",
+      "technologies": [
+        "React",
+        "Supabase",
+        "JavaScript"
+      ],
+      "url": "[INSERT REPOSITORY URL]"
+    },
+    {
+      "id": "project-3",
+      "name": "CAMPUSPULSE",
+      "subtitle": "Campus Issue Tracker",
+      "description": "A campus-focused platform for managing and tracking issues.",
+      "technologies": [
+        "React",
+        "Supabase"
+      ],
+      "url": "[INSERT REPOSITORY URL]"
+    },
+    {
+      "id": "project-4",
+      "name": "Featured Project",
+      "subtitle": "Configurable Showcase",
+      "description": "Configure this featured project in config.json.",
+      "technologies": [
+        "Configurable"
+      ],
+      "url": "[INSERT REPOSITORY URL]"
+    }
+  ],
+  "socials": [
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "@thevedantrajeshgawade8",
+      "url": "[https://github.com/thevedantrajeshgawade8]",
+      "icon": "siGithub",
+      "accent": "#39D353"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "handle": "Connect on LinkedIn",
+      "url": "[https://www.linkedin.com/in/vedant-gawade-13a619414?utm_source=share_via&utm_content=profile&utm_medium=member_android]",
+      "icon": "custom:linkedin",
+      "accent": "#58A6FF"
+    }
+  ]
+}
